@@ -18,7 +18,7 @@ https://github.com/ytai/ioio/wiki/Eclipse-Troubleshooting
 4. Official IOIO documentation is here
 https://github.com/ytai/ioio/wiki
 
-  A useful guide for simple HelloIOIO app
+  An another useful guide for simple HelloIOIO app
   https://www.sparkfun.com/tutorials/280
 
 

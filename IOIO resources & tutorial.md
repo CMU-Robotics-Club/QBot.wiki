@@ -1,4 +1,4 @@
-For the ioio toturial:
+For the ioio tutorial:
 Go to the ioio document for all the resources
 
 

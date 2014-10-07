@@ -1,3 +1,5 @@
 Welcome to the QBot wiki!
 
-Qualcomm is coming in Thursday 10/2
+We meet 4:30-5:30 Tuesdays
+
+alandau@andrew.cmu.edu (Effie Landau)

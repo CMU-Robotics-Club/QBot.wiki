@@ -1,8 +1,4 @@
-For 30th Sept
+December 2
 
-1.Bring everyone's laptop
-
-2.Try to set up the environment on eclipse to compile the code
-
-3.Work on the wiki page about the ioio library and MDRNavigatorActivity
-
+- Video of Mobot course
+- Planning for winter break
